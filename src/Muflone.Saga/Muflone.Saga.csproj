@@ -4,18 +4,17 @@
     <TargetFramework>net10.0</TargetFramework>
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-    <Version>10.2.1</Version>
+    <Version>10.3.0</Version>
     <Authors>Alessandro Colla, Alberto Acerbis</Authors>
     <Copyright>Alessandro Colla, Alberto Acerbis and contributors</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-  
     <Description>Saga base implementation for Muflone</Description>
     <PackageProjectUrl>https://github.com/CQRS-Muflone/Muflone.Saga</PackageProjectUrl>
     <RepositoryUrl>https://github.com/CQRS-Muflone/Muflone.Saga</RepositoryUrl>
     <RepositoryType>Git</RepositoryType>
     <PackageIcon>Muflone.png</PackageIcon>
     <PackageTags>Muflone, Saga, CQRS, DDD</PackageTags>
-<PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
 
   <ItemGroup>
